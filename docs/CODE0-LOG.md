@@ -1,19 +1,85 @@
-# Code0 development activity log
+# Code0 Development Activity Log
 
-> **Integrity note:** This log is a template until the developer performs and verifies each action using the **Frigga Code0 VS Code extension**. GitHub-based coding or assistance from other AI tools is not Code0 usage. Do not present unperformed actions as completed.
+## Project: CareerPilot
+**Role:** Software Developer Intern Assessment
+**Tool:** Frigga Code0
+**Technology:** MERN Stack
 
-Record 3–5 real Code0 interactions before submission. For each, include the date, the exact prompt or task, what Code0 suggested or changed, how you independently validated it (command / API response / UI observation), and the outcome.
+---
 
-| # | Task performed with Code0 | Code0's contribution | Independent verification | Outcome |
-|---|---|---|---|---|
-| 1 | _Fill in after actual usage_ | _What Code0 did_ | _What you checked_ | _Result_ |
-| 2 | _Fill in after actual usage_ | _What Code0 did_ | _What you checked_ | _Result_ |
-| 3 | _Fill in after actual usage_ | _What Code0 did_ | _What you checked_ | _Result_ |
+## Activity 1: Backend Port Conflict Resolution
 
-## Suggested real Code0 tasks
+**Problem:** The backend encountered an EADDRINUSE error
+on port 5000.
 
-1. **API review:** Ask Code0 to trace validation and ownership checks in `server/src/routes/applications.js`. Independently execute `npm test` and verify 401/404 status behavior.
-2. **React UI review:** Ask Code0 to review form accessibility and loading states in `client/src/App.jsx`. Independently navigate by keyboard, submit invalid forms, and inspect error messages.
-3. **Debugging:** Use Code0 to explain a genuine run-time or integration issue you encounter. Record actual changes and rerun the failing flow.
-4. **Refactoring:** Ask Code0 for targeted suggestions to remove duplication while keeping CRUD behavior. Verify via lint, build, and manual retesting.
-5. **Testing:** Ask Code0 to propose missing test cases and add only cases you understand. Verify the assertions and test results yourself.
+**Code0 Contribution:** Assisted in resolving the port
+conflict and updating the Vite API proxy to port 5001.
+
+**Verification:** Executed npm run dev and verified
+application accessibility through the browser.
+
+**Outcome:** The application was accessible locally
+using the updated configuration.
+
+---
+
+## Activity 2: Duplicate Mongoose Index Resolution
+
+**Problem:** Mongoose reported a duplicate email index.
+
+**Code0 Contribution:** Removed the redundant schema.index()
+declaration while preserving the unique email constraint.
+
+**Verification:** Reviewed the User model and executed
+npm test. All seven backend tests passed.
+
+**Outcome:** Redundant index declaration removed while
+maintaining email uniqueness.
+
+---
+
+## Activity 3: Frontend Code Review
+
+**Objective:** Identify potential frontend improvements.
+
+**Code0 Contribution:** Reviewed the React frontend and
+generated an improvement plan for developer approval.
+
+**Verification:** Reviewed and approved the proposed plan
+through the Code0 Tasks panel.
+
+**Outcome:** A structured frontend improvement plan
+was prepared and approved.
+
+---
+
+## Activity 4: Frontend Improvement and Debugging
+
+**Objective:** Implement the approved frontend improvements.
+
+**Code0 Contribution:** Started frontend modifications.
+Implementation was interrupted due to the OpenRouter
+daily request limit, leaving a JSX syntax error.
+
+**Verification:** The missing closing brace was corrected
+separately with ChatGPT assistance.
+
+Commands executed:
+- npm run lint
+- npm run build
+
+**Outcome:** ESLint completed successfully and the
+production build passed. The complete improvement plan
+remains unverified.
+
+---
+
+## Learning Experience
+
+Code0 assisted in debugging, configuration management,
+code review and frontend development. I learned the
+importance of independently reviewing AI-generated code,
+testing changes and validating application functionality.
+
+Additional ChatGPT assistance was used for troubleshooting
+and documentation.

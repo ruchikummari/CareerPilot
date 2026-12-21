@@ -76,7 +76,7 @@ npm run dev
 ```
 
 - Frontend: http://localhost:5173
-- Backend health endpoint: http://localhost:5000/api/health
+- Backend health endpoint: http://localhost:5001/api/health
 - Vite proxies `/api` to the local backend, so frontend requests require no custom URL.
 - If you use a separately hosted API, configure `VITE_API_URL` at frontend build time, and `CLIENT_ORIGIN` on the backend. For cross-site deployment, cookie `SameSite` and CSRF protections will need additional setup before use.
 
@@ -110,9 +110,22 @@ API tests verify health, registration, password hashing, duplicate emails, login
 
 See `docs/TESTING.md` for manual checks and known limitations.
 
-## Screenshots / demo
+## Screenshots
 
-Run the app locally and capture **registration, dashboard, applications table and create/edit form**. Add screenshots to `docs/screenshots/` and reference them here. **No hosted demo or screenshots are claimed until verified.**
+### Login Page
+![Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/home.png)
+
+### Applications
+![Applications](screenshots/applications.png)
+
+### Application View
+![Application View](screenshots/application-view.png)
+
+### New Application
+![New Application](screenshots/newApplication.png)
 
 ## AI development experience — Code0
 

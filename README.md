@@ -127,9 +127,30 @@ See `docs/TESTING.md` for manual checks and known limitations.
 ### New Application
 ![New Application](screenshots/newApplication.png)
 
-## AI development experience — Code0
+## AI Development Experience — Code0
 
-The assignment specifically requires the **[Frigga Code0 extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0)** and 3–5 documented uses. See [`docs/CODE0-LOG.md`](docs/CODE0-LOG.md) for the structured log and suggestions for hands-on reviews, refactoring, debugging and test generation. **The log must be completed from actual Code0 interactions**; assistance from other tools must not be attributed to Code0.
+I used the Frigga Code0 VS Code extension during
+development for the following activities:
+
+1. Backend Debugging – Assisted in resolving port
+   conflicts and updating the Vite API proxy.
+
+2. Database Optimization – Removed a redundant
+   Mongoose email index while preserving uniqueness.
+
+3. Frontend Review – Reviewed React components and
+   generated an improvement plan.
+
+4. Frontend Implementation – Attempted frontend
+   improvements before reaching the API usage limit.
+   A resulting JSX error was subsequently resolved
+   with separate ChatGPT assistance.
+
+These activities helped me understand debugging,
+configuration management and independent validation
+of AI-generated code.
+
+[View detailed Code0 activity log](docs/CODE0-LOG.md)
 
 ## Future improvements
 
@@ -138,14 +159,4 @@ The assignment specifically requires the **[Frigga Code0 extension](https://mark
 - More targeted insight metrics and interview prep workflows.
 - Password recovery and production-grade deployment hardening.
 
-## Submission checklist
 
-- [x] MERN architecture, application routes, persistent MongoDB models, validation/error handling.
-- [x] Account separation and owner-restricted CRUD endpoints.
-- [x] Frontend dashboard, forms, search, filter, responsive layout.
-- [x] Automated API tests and CI workflow (execution status must be verified).
-- [x] Setup, architecture, testing and limitation documentation.
-- [ ] Run full local/manual QA and record evidence.
-- [ ] Complete 3–5 genuine Code0 interactions with independent verification.
-- [ ] Add screenshots or a short screen recording.
-- [ ] Verify CI is green on `main`, then submit the public repository URL.
